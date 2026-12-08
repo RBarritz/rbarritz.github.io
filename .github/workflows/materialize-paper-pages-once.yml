@@ -1,0 +1,64 @@
+name: Stage verified paper pages once
+on:
+  push:
+    branches: [paper-pages-2026-12-08]
+    paths: [.github/workflows/materialize-paper-pages-once.yml]
+permissions:
+  contents: write
+concurrency:
+  group: paper-pages-materialize-2026-12-08
+  cancel-in-progress: false
+jobs:
+  materialize:
+    if: github.repository == 'RBarritz/rbarritz.github.io' && github.ref == 'refs/heads/paper-pages-2026-12-08'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate the archive and write the separate review branch
+        shell: bash
+        env:
+          RELEASE_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=83fd73c98e833783633c3ded9d98890bd2a30e53
+          archive=github-pages-paper-records-overlay.zip
+          ready=refs/heads/paper-pages-2026-12-08-ready
+          git init --quiet
+          git remote add origin https://github.com/RBarritz/rbarritz.github.io.git
+          git fetch --quiet --no-tags origin "$GITHUB_REF" refs/heads/main:refs/remotes/origin/main
+          test "$(git rev-parse refs/remotes/origin/main)" = "$base"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          zip_path="$RUNNER_TEMP/$archive"
+          git show "$GITHUB_SHA:$archive" > "$zip_path"
+          echo "d65bd26340f254d3a268ec59be3e000dbbf15a2503f83cffecab24de20de92fb  $zip_path" | sha256sum --check
+          git checkout --quiet --detach "$base"
+          python3 - "$zip_path" <<'PY'
+          import hashlib
+          from pathlib import Path
+          import re
+          import subprocess
+          import sys
+          import zipfile
+
+          with zipfile.ZipFile(sys.argv[1]) as archive:
+              names = archive.namelist()
+              assert len(names) == len(set(names)) == 141
+              assert 'index.html' in names
+              assert all(name == 'index.html' or re.fullmatch(r'papers/[0-9]{8}/index\.html', name) for name in names)
+              assert archive.testzip() is None
+              assert hashlib.sha256(archive.read('index.html')).hexdigest() == 'e7ddaf26d35598cf6341d7dfdd1b65652c20041ef0d843eea68f3e77e4464672'
+              for name in sorted(names):
+                  target = Path(name)
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(archive.read(name))
+              subprocess.run(['git','add','--','index.html','papers'],check=True)
+              checked = subprocess.check_output(['git','diff','--cached','--name-only','-z']).decode().strip('\0').split('\0')
+              assert set(checked) == set(names)
+              for name in names:
+                  assert subprocess.check_output(['git','show',':'+name]) == archive.read(name)
+          print('Verified all 141 staged HTML files. No other files are modified.')
+          PY
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish 140 Zenodo paper detail pages'
+          authorization="$(printf 'x-access-token:%s' "$RELEASE_TOKEN" | base64 -w0)"
+          echo "::add-mask::$authorization"
+          GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $authorization" git push --force-with-lease="$ready:" origin "HEAD:$ready"
