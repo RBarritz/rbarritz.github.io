@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sharp state complexity for a quadratic Bernoulli factory</title>
+  <link rel="canonical" href="https://rbarritz.github.io/papers/23733099/">
+  <link rel="stylesheet" href="/style.css">
+  <meta name="citation_title" content="Sharp state complexity for a quadratic Bernoulli factory">
+  <meta name="citation_author" content="Robert Barritz">
+  <meta name="citation_publication_date" content="2026/10/28">
+  <meta name="citation_doi" content="10.5281/zenodo.23744049">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="Bernoulli factory; finite automata; state complexity; exact sampling; coupling">
+  <meta name="keywords" content="Bernoulli factory, finite automata, state complexity, exact sampling, coupling">
+  <meta name="citation_pdf_url" content="https://rbarritz.github.io/scholar-pilot/Bernoulli_memory_v2.pdf">
+</head>
+<body>
+  <nav aria-label="Site navigation"><a href="/">Robert Barritz / Publications</a></nav>
+  <main>
+    <h1>Sharp state complexity for a quadratic Bernoulli factory</h1>
+    <p><a href="https://orcid.org/0009-0009-0515-060X">Robert Barritz</a></p>
+    <p class="edition">Preprint · Version 2 · <time datetime="2026-10-28">28 October 2026</time></p>
+    <p><a id="exact-pdf" href="https://rbarritz.github.io/scholar-pilot/Bernoulli_memory_v2.pdf">Read the PDF for this edition</a></p>
+    <p><a id="master-doi" href="https://doi.org/10.5281/zenodo.23733099">Zenodo master DOI</a> · <a id="version-doi" href="https://doi.org/10.5281/zenodo.23744049">Zenodo DOI for this edition</a></p>
+    <section id="abstract" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+<p>A deterministic finite-state Bernoulli factory reads an unknown <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math>-coin, with every transient state charged, including randomness extraction. For <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msub><mi>f</mi><mi>m</mi></msub><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002F;</mo><mo stretchy="false">[</mo><mn>2</mn><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><msup><mn>2</mn><mi>m</mi></msup><mo stretchy="false">&#x00028;</mo><mn>2</mn><mi>p</mi><mo>&#x02212;</mo><mn>1</mn><msup><mo stretchy="false">&#x00029;</mo><mn>2</mn></msup><mo stretchy="false">&#x00029;</mo><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">f_m(p)=1/[2(1+2^m(2p-1)^2)]</annotation></semantics></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>m</mi><mo>&#x02265;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m\ge1</annotation></semantics></math> integral, we give two exact realizations with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>O</mi><mo stretchy="false">&#x00028;</mo><msup><mn>2</mn><mrow><mi>m</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></msup><mo stretchy="false">&#x00029;</mo></mrow><annotation encoding="application/x-tex">O(2^{m/2})</annotation></semantics></math> states, matching the classical lower order. The first realizes positive coefficient profiles through four bounded-run word languages and has a smaller explicit state constant. The second samples the same profiles through medians of subsets of sizes one, three and five, then tests geometric monomials using adjacent coupled random walks. It uses at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>12000</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">12000d</annotation></semantics></math> states, where <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>d</mi><mo>&#x0003D;</mo><mi>&#x02308;</mi><msqrt><mrow><mn>3</mn><mo stretchy="false">&#x00028;</mo><msup><mn>2</mn><mrow><mi>m</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup><mo>&#x0002B;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></msqrt><mi>&#x02309;</mi></mrow><annotation encoding="application/x-tex">d=\lceil\sqrt{3(2^{m+1}+1)}\rceil</annotation></semantics></math>, and has expected toss count at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>600</mn><msup><mi>d</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">600d^4</annotation></semantics></math> uniformly for <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>p</mi><mo>&#x02208;</mo><mo stretchy="false">[</mo><mn>1</mn><mo>&#x0002F;</mo><mn>4</mn><mo>&#x0002C;</mo><mn>3</mn><mo>&#x0002F;</mo><mn>4</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">p\in[1/4,3/4]</annotation></semantics></math>, and at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>200</mn><mo stretchy="false">&#x00028;</mo><mi>d</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><msup><mi>d</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">200(d+1)d^2</annotation></semantics></math> at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>p</mi><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002F;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">p=1/2</annotation></semantics></math>. Thus optimal state order is compatible with polynomial mean time in <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msup><mn>2</mn><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">2^m</annotation></semantics></math>. This replaces the first realization&#x27;s <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>exp</mi><mo stretchy="false">&#x00028;</mo><mi>&#x00398;</mi><mo stretchy="false">&#x00028;</mo><msup><mn>2</mn><mrow><mi>m</mi><mo>&#x0002F;</mo><mn>2</mn></mrow></msup><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mrow><annotation encoding="application/x-tex">\exp(\Theta(2^{m/2}))</annotation></semantics></math> fair-bias toss cost without using a free coin, arithmetic register or continuation.</p>
+    </section>
+    <p id="zenodo-keywords">Zenodo keywords: Bernoulli factory · finite automata · state complexity · exact sampling · coupling</p>
+    <p id="msc">MSC2020 (independently assigned): 68Q45 — Formal languages and automata. <a href="https://msc2020.org/">MSC2020 taxonomy</a></p>
+    <p>License <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p>
+  </main>
+</body>
+</html>
