@@ -26,6 +26,18 @@
       <h2 id="abstract-heading">Abstract</h2>
 <p>We construct a weakly <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msub><mi>C</mi><mi>L</mi></msub></mrow><annotation encoding="application/x-tex">C_L</annotation></semantics></math>-saturated spanning tree in <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msub><mi>P</mi><mi>a</mi></msub><mo lspace="0.22em" rspace="0.22em"><mrow><mi>&#x025FB;</mi></mrow></mo><msub><mi>P</mi><mi>b</mi></msub></mrow><annotation encoding="application/x-tex">P_a\mathbin{\square} P_b</annotation></semantics></math> for all <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x02265;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">a,b\ge3</annotation></semantics></math> and even <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>8</mn><mo>&#x02264;</mo><mi>L</mi><mo>&#x0003C;</mo><mi>a</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">8\le L&lt;ab</annotation></semantics></math>. Consequently the weak saturation number is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>a</mi><mi>b</mi><mo>&#x02212;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">ab-1</annotation></semantics></math>. The core reduction covers every nonsquare and leaves one critical target in each sufficiently large square. The remaining even-square construction keeps a remote bottom edge in every witness on six rows; a two-row graft transports that edge and raises the target by twice the width. An odd-height anchored construction covers the odd squares. The proof also uses deficit-band constructions and a direct protected-edge cycle construction. Expanded coordinate dependencies and exact small base certificates accompany this manuscript.</p>
     </section>
+    <section id="verify-edition" aria-labelledby="verify-edition-heading">
+      <h2 id="verify-edition-heading">Verify this edition</h2>
+      <p><strong>Lean-verified scope for Version 1.</strong> The exact ordinary weak-saturation value and attaining spanning tree for all even proper target lengths in the stated grid family.</p>
+      <p>The published result applies to a,b at least 3 and even 8 ≤ L &lt; ab. See the paper-scope map for the lower bound, construction and finite-base hypotheses.</p>
+      <p>Download the <a href="https://zenodo.org/records/23476487/files/GRID_CYCLE_PROPER_CYCLES_PUBLIC_SUPPORT_V1.zip?download=1">Lean sources and evidence for Version 1 (ZIP)</a>. Inside, start with:</p>
+      <ul>
+        <li><code>formal/proper-proof/assurance/CURRENT_PAPER_SCOPE.json</code> for theorem statements, hypotheses and declarations.</li>
+        <li><code>formal/REBUILD.md</code> for pinned dependencies and replay commands.</li>
+        <li><code>reports/PROPER_VERIFICATION_AND_REPRODUCIBILITY.md</code> for the recorded verification.</li>
+      </ul>
+      <p>The exact-edition verification report records strict kernel checks and the unchanged 631-source closure. The printed six-row order also has a separate bounded check for 45 even widths.</p>
+    </section>
     <p id="zenodo-keywords">Zenodo keywords: weak saturation · rectangular grid · cycle · graph theory</p>
     <p id="msc">MSC2020 (independently assigned): 05C35 — Extremal problems in graph theory. <a href="https://msc2020.org/">MSC2020 taxonomy</a></p>
     <p>License <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p>
