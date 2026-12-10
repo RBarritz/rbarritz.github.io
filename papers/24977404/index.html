@@ -26,6 +26,18 @@
       <h2 id="abstract-heading">Abstract</h2>
 <p>We characterize the forward window widths that detect exponentially large weighted positive mass for a real function whose meromorphic Laplace transform has simple poles and satisfies exponential bounds on one left line and at suitable closing heights. The exact criterion depends on the squared envelope values for normalized octave pole counts up to a height proportional to the window origin divided by its width. A positive average cancels the unwanted poles in a finite rectangle, so individual residues may be arbitrarily large. We construct a transform with a linear pole count and bounded values on the closing contours for which every fixed compact positive smoothing leaves unbounded residues arbitrarily close to the rightmost pole abscissa.</p>
     </section>
+    <section id="verify-edition" aria-labelledby="verify-edition-heading">
+      <h2 id="verify-edition-heading">Verify this edition</h2>
+      <p><strong>Lean-verified scope for Version 1.</strong> All proved results, including both candidate theorems and the start-wise transfer.</p>
+      <p>The first theorem assumes the printed contour-growth and pole-count bounds. The second uses signed close pairs and compact positive smoothing. The claim and proof maps specify the exact endpoints.</p>
+      <p>Download the <a href="https://zenodo.org/records/24977405/files/Sharp-detection-windows-under-exponential-contour-growth-v1-support.zip?download=1">Lean sources and evidence for Version 1 (ZIP)</a>. Inside, start with:</p>
+      <ul>
+        <li><code>CLAIMS.md</code> for theorem statements, hypotheses and declarations.</li>
+        <li><code>lean/README.md</code> for pinned dependencies and replay commands.</li>
+        <li><code>lean/audit/clean-build.json</code> for the recorded verification.</li>
+      </ul>
+      <p>The archived build compiled all 409 project modules from empty output with pinned dependencies. Separate source and native axiom replay records describe their coverage. No qualified human mathematical reading is documented.</p>
+    </section>
     <p id="zenodo-keywords">Zenodo keywords: Laplace transforms · pole counting · positive filters · contour integration · detection windows</p>
     <p id="msc">MSC2020 (independently assigned): 44A10 — Laplace transform. <a href="https://msc2020.org/">MSC2020 taxonomy</a></p>
     <p>License <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p>
