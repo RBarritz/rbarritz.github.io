@@ -26,6 +26,18 @@
       <h2 id="abstract-heading">Abstract</h2>
 <p>We characterize fundamental positivity among naturally labeled posets formed from a longest chain by adding one element attached on both sides and one element attached on one side. A short condition on the attachment endpoints is equivalent both to fundamental positivity and to containment of fundamental supports. Necessity is detected by two-descent support, encoded by a product of two interval sums. Sufficiency follows from relation deletion and a direct descent-preserving injection for an endpoint swap. The injection has an explicit rectangular complement, and every nontrivial swap gives a comparison beyond relation deletion under any vertex bijection. This treats a restricted interacting case of the Type-B-foot extension proposed by Lesnevich and McNamara. We also formulate a window-count conjecture for arbitrary numbers of feet at a fixed spine length; the classification proved here is its two-foot instance.</p>
     </section>
+    <section id="verify-edition" aria-labelledby="verify-edition-heading">
+      <h2 id="verify-edition-heading">Verify this edition</h2>
+      <p><strong>Lean-verified scope for Version 2.</strong> Theorem 1, Lemmas 2–3, Example 4, and Proposition 5 have kernel-checked counterparts. Conjecture 6 remains open.</p>
+      <p><strong>Start with Theorem 1.</strong> For admissible, naturally labeled two-foot posets with the same spine length and the same one-sided foot orientation, the endpoint criterion is equivalent to both F-positivity and containment of fundamental support. Opposite orientations give no support containment in either direction. The declaration <code>TwoFoot.theorem1_actual</code> is in <code>lean/TwoFoot/PaperStatement.lean</code>.</p>
+      <p>Download the <a href="https://zenodo.org/records/24693414/files/PPARTITION_TWO_FOOT_SUPPORT_V2.zip?download=1">Lean sources and evidence for Version 2 (ZIP)</a>. Inside, start with:</p>
+      <ul>
+        <li><code>CLAIM_MAP.md</code> for theorem names, hypotheses, and source files.</li>
+        <li><code>README.md</code> for the rebuild and audit commands using Lean 4.19.0 and pinned dependencies.</li>
+        <li><code>FULL_LEAN_DECISION.md</code> for the recorded rebuild, kernel replay of 34 project modules, and edition linkage. The recorded Windows rebuild reused dependency artifacts.</li>
+      </ul>
+      <p>The link from paper statements to Lean follows the example of the <a href="https://florisvandoorn.com/carleson/blueprint/">Carleson formalization blueprint</a>.</p>
+    </section>
     <p id="zenodo-keywords">Zenodo keywords: P-partitions · quasisymmetric functions · fundamental positivity · posets · linear extensions · support containment · descent-preserving injections</p>
     <p id="msc">MSC2020 (independently assigned): 06A07 — Combinatorics of partially ordered sets. <a href="https://msc2020.org/">MSC2020 taxonomy</a></p>
     <p>License <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p>
