@@ -30,7 +30,25 @@
       <h2 id="verify-edition-heading">Verify this edition</h2>
       <p><strong>Lean-verified scope for Version 2.</strong> Theorem 1, Lemmas 2–3, Example 4, and Proposition 5 have kernel-checked counterparts. Conjecture 6 remains open.</p>
       <p><strong>Start with Theorem 1.</strong> For admissible, naturally labeled two-foot posets with the same spine length and the same one-sided foot orientation, the endpoint criterion is equivalent to both F-positivity and containment of fundamental support. Opposite orientations give no support containment in either direction. The declaration <code>TwoFoot.theorem1_actual</code> is in <code>lean/TwoFoot/PaperStatement.lean</code>.</p>
-      <p>Download the <a href="https://zenodo.org/records/24693414/files/PPARTITION_TWO_FOOT_SUPPORT_V2.zip?download=1">Lean sources and evidence for Version 2 (ZIP)</a>. Inside, start with:</p>
+      <details>
+      <summary>Read the Lean signature for Theorem 1</summary>
+      <pre style="overflow-x: auto"><code>theorem theorem1_actual (k a b j A B J : ℕ) :
+    (Admissible k a b j → Admissible k A B J →
+      ((seriesSupport (k+2) (lowerSeries k a b j) ⊆ seriesSupport (k+2) (lowerSeries k A B J)) ↔
+        FPositive (k+2) (lowerSeries k a b j) (lowerSeries k A B J)) ∧
+      (FPositive (k+2) (lowerSeries k a b j) (lowerSeries k A B J) ↔
+        A ≤ a ∧ b ≤ B ∧ (j ≤ J ∨ (b ≤ J ∧ j ≤ B)))) ∧
+    (Structural.UpperAdmissible k a b j → Structural.UpperAdmissible k A B J →
+      ((seriesSupport (k+2) (upperSeries k a b j) ⊆ seriesSupport (k+2) (upperSeries k A B J)) ↔
+        FPositive (k+2) (upperSeries k a b j) (upperSeries k A B J)) ∧
+      (FPositive (k+2) (upperSeries k a b j) (upperSeries k A B J) ↔
+        A ≤ a ∧ b ≤ B ∧ (J ≤ j ∨ (J ≤ a ∧ A ≤ j)))) ∧
+    (Admissible k a b j → Structural.UpperAdmissible k A B J →
+      ¬ (seriesSupport (k+2) (lowerSeries k a b j) ⊆ seriesSupport (k+2) (upperSeries k A B J))) ∧
+    (Structural.UpperAdmissible k a b j → Admissible k A B J →
+      ¬ (seriesSupport (k+2) (upperSeries k a b j) ⊆ seriesSupport (k+2) (lowerSeries k A B J)))</code></pre>
+    </details>
+    <p>Download the <a href="https://zenodo.org/records/24693414/files/PPARTITION_TWO_FOOT_SUPPORT_V2.zip?download=1">Lean sources and evidence for Version 2 (ZIP)</a>. Inside, start with:</p>
       <ul>
         <li><code>CLAIM_MAP.md</code> for theorem names, hypotheses, and source files.</li>
         <li><code>README.md</code> for the rebuild and audit commands using Lean 4.19.0 and pinned dependencies.</li>
