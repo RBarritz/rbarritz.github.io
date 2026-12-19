@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The two lowest spanning-tree counts in regular graphs near multiples of twice the degree</title>
+  <link rel="canonical" href="https://rbarritz.github.io/papers/25335747/">
+  <link rel="stylesheet" href="/style.css">
+  <meta name="citation_title" content="The two lowest spanning-tree counts in regular graphs near multiples of twice the degree">
+  <meta name="citation_author" content="Robert Barritz">
+  <meta name="citation_publication_date" content="2026/12/18">
+  <meta name="citation_doi" content="10.5281/zenodo.25335748">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="spanning trees; regular graphs; extremal graph theory; bipartite graphs; triangle-free graphs; graph isomorphism">
+  <meta name="keywords" content="spanning trees, regular graphs, extremal graph theory, bipartite graphs, triangle-free graphs, graph isomorphism">
+</head>
+<body>
+  <nav aria-label="Site navigation"><a href="/">Robert Barritz / Publications</a></nav>
+  <main>
+    <h1>The two lowest spanning-tree counts in regular graphs near multiples of twice the degree</h1>
+    <p><a href="https://orcid.org/0009-0009-0515-060X">Robert Barritz</a></p>
+    <p class="edition">Preprint · Version 1 · <time datetime="2026-12-18">18 December 2026</time></p>
+    <p><a id="exact-pdf" href="https://zenodo.org/records/25335748/files/The%20two%20lowest%20spanning-tree%20counts%20in%20regular%20graphs%20-%20Version%201.pdf?download=1">Read the PDF for this edition</a></p>
+    <p><a id="master-doi" href="https://doi.org/10.5281/zenodo.25335747">Zenodo master DOI</a> · <a id="version-doi" href="https://doi.org/10.5281/zenodo.25335748">Zenodo DOI for this edition</a></p>
+    <section id="abstract" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+<p>Let <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>d</mi><mo>&#x02265;</mo><msup><mn>10</mn><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">d\ge10^6</annotation></semantics></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>h</mi><mo>&#x02265;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">h\ge2</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>1</mn><mo>&#x02264;</mo><mi>r</mi><mo>&#x02264;</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">1\le r\le h</annotation></semantics></math>, with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>2000</mn><mi>r</mi><mo stretchy="false">&#x00028;</mo><mn>2</mn><mi>log</mi><mi>d</mi><mo>&#x0002B;</mo><mn>3</mn><mo stretchy="false">&#x00029;</mo><mo>&#x02264;</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">2000r(2\log d+3)\le d</annotation></semantics></math>. For connected simple <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>d</mi></mrow><annotation encoding="application/x-tex">d</annotation></semantics></math>-regular graphs on <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>2</mn><mi>d</mi><mi>h</mi><mo>&#x0002B;</mo><mn>2</mn><mi>r</mi></mrow><annotation encoding="application/x-tex">2dh+2r</annotation></semantics></math> vertices, we determine the two smallest distinct spanning-tree counts in each of the bipartite and the bridgeless triangle-free classes. The equality graphs coincide in the two classes. They are rings of three explicit two-port blocks. The minimum uses one adjacent-port block for each extra vertex pair, and the second value changes exactly one of these blocks to the nonadjacent-port type. We classify these graphs up to isomorphism and give the number of classes at each value, including rings of two blocks.</p>
+    </section>
+    <section id="verify-edition" aria-labelledby="verify-edition-heading">
+      <h2 id="verify-edition-heading">Verify this edition</h2>
+      <p><strong>Lean-verified scope for Version 1.</strong> Theorem 1 and its proved supporting estimates and identities for connected simple d-regular graphs of order 2dh+2r, separately in the bipartite and bridgeless triangle-free classes, with d≥10⁶, h≥2, 1≤r≤h and 2000r(2 log d+3)≤d. The small-degree computational illustration is outside Theorem 1.</p>
+      <p>The two smallest distinct spanning-tree counts, attainment, exact extremal ring classification and isomorphism class counts at both levels, including the two-block case.</p>
+      <p>Download the <a href="https://zenodo.org/records/25335748/files/The%20two%20lowest%20spanning-tree%20counts%20in%20regular%20graphs%20-%20Version%201%20-%20Support.zip?download=1">Lean sources and evidence for Version 1 (ZIP)</a>. Inside, start with:</p>
+      <ul>
+        <li><code>THEOREM-AUDIT.md and LEAN-COVERAGE.md</code> for theorem statements, hypotheses and declarations.</li>
+        <li><code>README.md and DEPENDENCIES.md</code> for pinned dependencies and replay commands.</li>
+        <li><code>verification/R7-SOURCE-REPLAY.json and VERIFICATION-REPORT.md</code> for the recorded verification.</li>
+      </ul>
+      <p>The prior Lean 4.19.0 Windows source replay compiled 224 project modules and three audit drivers, and matched all four expected audits. The independent Claude Linux source replay is reported at the same audit scope; its raw logs were not supplied and 24 historical external-object digest differences remain unexplained. Version 1 retains the exact theorem and 228 proof source files and no new Lean run was performed. The finite-list graph representation correspondence is explained in the coverage map. No qualified human mathematical examination is documented.</p>
+    </section>
+    <p id="zenodo-keywords">Zenodo keywords: spanning trees · regular graphs · extremal graph theory · bipartite graphs · triangle-free graphs · graph isomorphism</p>
+    <p id="msc">MSC2020 (independently assigned): 05C35 — Extremal problems in graph theory. <a href="https://msc2020.org/">MSC2020 taxonomy</a></p>
+    <p>License <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p>
+  </main>
+</body>
+</html>
