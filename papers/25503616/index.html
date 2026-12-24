@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prescribed first exchanges in SI-orderings of complementary spanning trees</title>
+  <link rel="canonical" href="https://rbarritz.github.io/papers/25503616/">
+  <link rel="stylesheet" href="/style.css">
+  <meta name="citation_title" content="Prescribed first exchanges in SI-orderings of complementary spanning trees">
+  <meta name="citation_author" content="Robert Barritz">
+  <meta name="citation_publication_date" content="2026/12/22">
+  <meta name="citation_doi" content="10.5281/zenodo.25503617">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="spanning trees; subsequence-interchangeable orderings; symmetric exchange; graphic matroids; tree contraction; formal verification">
+  <meta name="keywords" content="spanning trees, subsequence-interchangeable orderings, symmetric exchange, graphic matroids, tree contraction, formal verification">
+</head>
+<body>
+  <nav aria-label="Site navigation"><a href="/">Robert Barritz / Publications</a></nav>
+  <main>
+    <h1>Prescribed first exchanges in SI-orderings of complementary spanning trees</h1>
+    <p><a href="https://orcid.org/0009-0009-0515-060X">Robert Barritz</a></p>
+    <p class="edition">Preprint · Version 1 · <time datetime="2026-12-22">22 December 2026</time></p>
+    <p><a id="exact-pdf" href="https://zenodo.org/records/25503617/files/Prescribed-first-exchanges-in-SI-orderings.pdf?download=1">Read the PDF for this edition</a></p>
+    <p><a id="master-doi" href="https://doi.org/10.5281/zenodo.25503616">Zenodo master DOI</a> · <a id="version-doi" href="https://doi.org/10.5281/zenodo.25503617">Zenodo DOI for this edition</a></p>
+    <section id="abstract" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+<p>For two complementary spanning trees, a subsequence-interchangeable (SI) ordering pairs their edges so that replacing any interval of source-tree edges by their mates leaves a spanning tree. We study the stronger question of prescribing both physical edges in the first exchange. A symmetric exchange at either end of an SI ordering must have a forward orientation: the partner-tree path crosses the source fundamental cut in the direction of the proposed exchange. We give constructive, computer-assisted proofs that every forward symmetric pair can begin an SI ordering when the source has at most three nonleaf vertices, or four nonleaf vertices forming a star. Conversely, every source tree of diameter at least five has a Hamilton-path partner and a forward symmetric pair which cannot begin any SI ordering, although the same source edge has a different admissible first mate. The universal prescribed-pair property is hereditary under source contraction when opposite-colour parallel edges are admitted. In particular, for sources with at most four nonleaf vertices, the property is equivalent to diameter at most four.</p>
+    </section>
+    <section id="verify-edition" aria-labelledby="verify-edition-heading">
+      <h2 id="verify-edition-heading">Verify this edition</h2>
+      <p><strong>Lean-verified scope for Version 1.</strong> Theorem 1(i)–(iv), Lemmas 2–4 and the essential reductions, including complete finite certificate coverage and arbitrary physical lifting.</p>
+      <p>MP08Complete.lean covers both terminal orientations, the prescribed-pair property for at most three hubs and four-hub stars, the long-path obstruction and one-edge contraction heredity. The map records the exact physical-label conventions and hypotheses.</p>
+      <p>Download the <a href="https://zenodo.org/records/25503617/files/Prescribed-first-exchanges-in-SI-orderings-support.zip?download=1">Lean sources and evidence for Version 1 (ZIP)</a>. Inside, start with:</p>
+      <ul>
+        <li><code>assurance/THEOREM_HYPOTHESIS_MAP.md</code> for theorem statements, hypotheses and declarations.</li>
+        <li><code>lean/REBUILD.md</code> for pinned dependencies and replay commands.</li>
+        <li><code>assurance/VERIFICATION_REPORT.md</code> for the recorded verification.</li>
+      </ul>
+      <p>All 1,659 project modules have successful exact-source builds and separate kernel replay records with Lean 4.19.0; the 14 principal axiom audits use only standard Lean axioms. The public archive integrity check passed. Some diagnostic paths were removed from public logs with their original pins retained. One-edge contraction is formalized; its customary iterated interpretation and graph terminology are explained in prose. The results remain provisional.</p>
+    </section>
+    <p id="zenodo-keywords">Zenodo keywords: spanning trees · subsequence-interchangeable orderings · symmetric exchange · graphic matroids · tree contraction · formal verification</p>
+    <p id="msc">MSC2020 (independently assigned): 05B35 — Combinatorial aspects of matroids and geometric lattices. <a href="https://msc2020.org/">MSC2020 taxonomy</a></p>
+    <p>License <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p>
+  </main>
+</body>
+</html>
